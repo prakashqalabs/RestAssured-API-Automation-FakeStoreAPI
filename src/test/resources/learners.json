@@ -1,0 +1,54 @@
+{
+  "learners": [
+    {
+      "name": "Scott",
+      "location": "France",
+      "phone": "9988123478",
+      "courses": [
+        "python",
+        "java"
+      ],
+      "id": "8d00"
+    },
+    {
+      "name": "John",
+      "location": "Germany",
+      "phone": 9988123477,
+      "courses": [
+        "C",
+        "java"
+      ],
+      "id": "9499"
+    },
+    {
+      "id": "ba89",
+      "name": "Krishna",
+      "location": "Mathura",
+      "phone": "9876564637",
+      "courses": [
+        "Geeta",
+        "Ramayan"
+      ]
+    },
+    {
+      "id": "14a3",
+      "name": "Joshi",
+      "location": "Delhi",
+      "phone": "9875676567",
+      "courses": [
+        "Kumaoni",
+        "Garhwali"
+      ]
+    },
+    {
+      "id": "d665",
+      "courses": [
+        "Hindi",
+        "kumaoni"
+      ],
+      "phone": "9806546787",
+      "name": "sukki",
+      "location": "Delhi"
+    }
+  ]
+}
