@@ -10,7 +10,7 @@ public class Product {
     private String image;
 
     // Parameterized constructor
-    public Product(int id, String title, double price, String description, String category, String image) {
+    public Product(String title, double price, String description, String category, String image) {
         this.id = id;
         this.title = title;
         this.price = price;
