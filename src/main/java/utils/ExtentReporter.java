@@ -40,7 +40,7 @@ public class ExtentReporter implements ITestListener {
             // Generate a unique report name with timestamp
             String timeStamp = new SimpleDateFormat("yyyy.MM.dd.HH.mm.ss").format(new Date());
             reportName = "Extent-Report-" + timeStamp + ".html";
-            String reportPath = System.getProperty("user.dir") + "\\reports\\" + reportName;
+            String reportPath = System.getProperty("user.dir") + "/reports/" + reportName;
 
             // Configure the ExtentSparkReporter
             sparkReporter = new ExtentSparkReporter(reportPath);
@@ -147,7 +147,7 @@ public class ExtentReporter implements ITestListener {
      */
     private void openReport() {
         try {
-            File reportFile = new File(System.getProperty("user.dir") + "\\reports\\" + reportName);
+            File reportFile = new File(System.getProperty("user.dir") + "/reports/" + reportName);
             Desktop.getDesktop().browse(reportFile.toURI());
         } catch (IOException e) {
             e.printStackTrace();

@@ -17,6 +17,14 @@ public class Routes {
 
     //Users
 
+    public static final String GET_ALL_USERS="/products";
+    public static final String GET_USER_BY_ID = "/products/{id}";
+    public static final String GET_USERS_WITH_LIMIT = "/products?limit={limit}";
+    public static final String GET_USERS_SORTED = "/products?sort={order}";
+    public static final String CREATE_USER = "/products";
+    public static final String UPDATE_USER = "/products/{id}";
+    public static final String DELETE_USER = "/products/{id}";
+
 
     //Cart
 

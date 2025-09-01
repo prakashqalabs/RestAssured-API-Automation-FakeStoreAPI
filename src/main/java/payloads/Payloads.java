@@ -7,7 +7,7 @@ import java.util.Random;
 
 public class Payloads {
 
-    private static final Faker faker =new Faker();
+    static final Faker faker =new Faker();
     private static final String[] categories = {"electronics", "furniture", "clothing", "books", "beauty"};
     private static final Random random = new Random();
 
